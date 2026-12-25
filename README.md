@@ -48,10 +48,6 @@
   <img src="https://streak-stats.demolab.com?user=aaliya1719&hide_border=true&background=0D1117&ring=9D7BFF&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=E9E3FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A0A0B0" alt="GitHub total contributions and contribution streaks" />
 </div>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aaliya1719&theme=github_dark" width="100%" alt="GitHub contribution activity graph" />
-</div>
-
 ## Contribution snake
 
 <div align="center">
