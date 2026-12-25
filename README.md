@@ -40,8 +40,8 @@
 ## GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aaliya1719&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=9D7BFF&text_color=E9E3FF&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaliya1719&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=E9E3FF" alt="Most used languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aaliya1719&theme=github_dark" alt="GitHub statistics" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aaliya1719&theme=github_dark" alt="Languages across my repositories" />
 </div>
 
 <div align="center">
@@ -49,7 +49,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aaliya1719&bg_color=0D1117&color=E9E3FF&line=8B5CF6&point=C4B5FD&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aaliya1719&theme=github_dark" width="100%" alt="GitHub contribution activity graph" />
 </div>
 
 ## Contribution snake
