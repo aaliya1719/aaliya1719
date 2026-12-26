@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/profile-header.svg" alt="Aaliya Shaikh, a Computer Engineering student learning by building" width="100%" />
 
-  <br/><br/>
+  <br/>
 
   <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=18&duration=3000&pause=1000&color=B96F91&center=true&vCenter=true&width=600&lines=B.Tech+Computer+Engineering+Student;Building+Software%2C+AI%2FML+%26+Agentic+Systems;Open+Source+Contributor+%C2%B7+Java+%26+DSA;Turning+Ideas+into+Working+Applications" alt="Typing SVG" />
 
