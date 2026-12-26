@@ -148,14 +148,26 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
 ### GitHub at a glance
 
 <div align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=aaliya1719&hide_border=true&background=201A24&ring=D4B1DF&fire=D88EA8&currStreakLabel=E4C8EA&sideLabels=E7CCD8&currStreakNum=FFF7FA&sideNums=FFF7FA&dates=BCA9BD" alt="GitHub total contributions and current and longest streaks for Aaliya" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=aaliya1719&hide_border=true&background=201A24&ring=D4B1DF&fire=D88EA8&currStreakLabel=E4C8EA&sideLabels=E7CCD8&currStreakNum=FFF7FA&sideNums=FFF7FA&dates=BCA9BD" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=aaliya1719&hide_border=true&background=FAF5FB&ring=9D6B9E&fire=B96F91&currStreakLabel=5A385C&sideLabels=6E4C70&currStreakNum=251D2A&sideNums=251D2A&dates=7D637E" />
+    <img height="170" src="https://streak-stats.demolab.com?user=aaliya1719&hide_border=true&background=FAF5FB&ring=9D6B9E&fire=B96F91&currStreakLabel=5A385C&sideLabels=6E4C70&currStreakNum=251D2A&sideNums=251D2A&dates=7D637E" alt="GitHub total contributions and current and longest streaks for Aaliya" />
+  </picture>
 </div>
 
 <br/>
 
 <div align="center">
-  <img height="145" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aaliya1719&theme=dracula" alt="GitHub statistics" />
-  <img height="145" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aaliya1719&theme=dracula" alt="Languages across my repositories" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aaliya1719&theme=dracula" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aaliya1719&theme=default" />
+    <img height="145" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aaliya1719&theme=default" alt="GitHub statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aaliya1719&theme=dracula" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aaliya1719&theme=default" />
+    <img height="145" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aaliya1719&theme=default" alt="Languages across my repositories" />
+  </picture>
 </div>
 
 <br/>
