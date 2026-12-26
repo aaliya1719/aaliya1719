@@ -15,7 +15,7 @@
 
 ---
 
-### About me
+## About me
 
 I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ideas into working applications and exploring how software systems are built in the real world. I learn best by building, experimenting, and improving through hands-on development.
 
@@ -27,52 +27,64 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
 
 ---
 
-### Highlighted projects
+## Highlighted projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[Odyssey](https://github.com/aaliya1719/Odyssey)**<br/>
-<sub>An AI-assisted productivity platform that turns scattered goals and tasks into structured plans and focused missions.</sub><br/><br/>
+#### [Odyssey](https://github.com/aaliya1719/Odyssey)
+
+An AI-assisted productivity platform that turns scattered goals and tasks into structured plans and focused missions.
+
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" height="20" alt="React" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="20" alt="TypeScript" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" height="20" alt="Vite" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" height="20" alt="Supabase" /><br/><br/>
-<sub>[Repository](https://github.com/aaliya1719/Odyssey) · [Live site](https://odyssey-nine-olive.vercel.app)</sub>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" height="20" alt="Supabase" />
+
+[Repository](https://github.com/aaliya1719/Odyssey) · [Live site](https://odyssey-nine-olive.vercel.app)
 
 </td>
 <td width="50%" valign="top">
 
-**[Nightshift Debt Crew](https://github.com/aaliya1719/nightshift-debt-crew)**<br/>
-<sub>An agentic TypeScript system for finding and repairing low-risk technical debt with bounded changes, deterministic checks, and human review.</sub><br/><br/>
+#### [Nightshift Debt Crew](https://github.com/aaliya1719/nightshift-debt-crew)
+
+An agentic TypeScript system for finding and repairing low-risk technical debt with bounded changes, deterministic checks, and human review.
+
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="20" alt="TypeScript" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" height="20" alt="Node.js" />
-<img src="https://img.shields.io/badge/SonarQube_Cloud-4E9BCD?style=flat-square&logo=sonarqubecloud&logoColor=white" height="20" alt="SonarQube Cloud" /><br/><br/>
-<sub>[Repository](https://github.com/aaliya1719/nightshift-debt-crew)</sub>
+<img src="https://img.shields.io/badge/SonarQube_Cloud-4E9BCD?style=flat-square&logo=sonarqubecloud&logoColor=white" height="20" alt="SonarQube Cloud" />
+
+[Repository](https://github.com/aaliya1719/nightshift-debt-crew)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[ExecMind AI](https://github.com/aaliya1719/execmind-ai)**<br/>
-<sub>A Google ADK multi-agent business-analysis app that turns sales datasets into an executive report across sales, marketing, and finance perspectives.</sub><br/><br/>
+#### [ExecMind AI](https://github.com/aaliya1719/execmind-ai)
+
+A Google ADK multi-agent business-analysis app that turns sales datasets into an executive report across sales, marketing, and finance perspectives.
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="20" alt="Python" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" height="20" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Google_ADK-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" height="20" alt="Google ADK" /><br/><br/>
-<sub>[Repository](https://github.com/aaliya1719/execmind-ai) · [Demo walkthrough](https://youtu.be/ism_Ad8JDIo)</sub>
+<img src="https://img.shields.io/badge/Google_ADK-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" height="20" alt="Google ADK" />
+
+[Repository](https://github.com/aaliya1719/execmind-ai) · [Demo walkthrough](https://youtu.be/ism_Ad8JDIo)
 
 </td>
 <td width="50%" valign="top">
 
-**[Virasat](https://github.com/aaliya1719/Virasat)**<br/>
-<sub>An interactive prototype for exploring India's living heritage through regions, traditions, and cultural discovery hubs.</sub><br/><br/>
+#### [Virasat](https://github.com/aaliya1719/Virasat)
+
+An interactive prototype for exploring India's living heritage through regions, traditions, and cultural discovery hubs.
+
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" height="20" alt="React" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" height="20" alt="Vite" />
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" height="20" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="20" alt="Python" /><br/><br/>
-<sub>[Repository](https://github.com/aaliya1719/Virasat) · [Live site](https://virasat-legacy.vercel.app)</sub>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="20" alt="Python" />
+
+[Repository](https://github.com/aaliya1719/Virasat) · [Live site](https://virasat-legacy.vercel.app)
 
 </td>
 </tr>
@@ -80,32 +92,38 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
 
 ---
 
-### Course-based AWS highlights
+## Course-based AWS highlights
 
-<sub>Part of my **Udacity AWS AI Engineering** coursework (includes starter materials; shared as hands-on learning builds).</sub>
+Part of my **Udacity AWS AI Engineering** coursework (includes starter materials; shared as hands-on learning builds).
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-**[Bedrock AgentCore Support Agent](https://github.com/aaliya1719/project-aws-agentcore-customer-support-agent)**<br/>
-<sub>Progressive support agent with cloud tools, knowledge base, memory, and runtime deployment.</sub><br/><br/>
+#### [Bedrock AgentCore Support Agent](https://github.com/aaliya1719/project-aws-agentcore-customer-support-agent)
+
+Progressive support agent with cloud tools, knowledge base, memory, and runtime deployment.
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="20" alt="Python" />
 <img src="https://img.shields.io/badge/Bedrock_AgentCore-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900" height="20" alt="Amazon Bedrock AgentCore" />
 
 </td>
 <td width="33%" valign="top">
 
-**[Multi-Agent E-Commerce RAG](https://github.com/aaliya1719/aws-multi-agent-ecom-rag-project)**<br/>
-<sub>Multi-agent customer service starter collaborating on order lookups, policies, and escalations.</sub><br/><br/>
+#### [Multi-Agent E-Commerce RAG](https://github.com/aaliya1719/aws-multi-agent-ecom-rag-project)
+
+Multi-agent customer service starter collaborating on order lookups, policies, and escalations.
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="20" alt="Python" />
 <img src="https://img.shields.io/badge/Bedrock-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900" height="20" alt="Amazon Bedrock" />
 
 </td>
 <td width="33%" valign="top">
 
-**[Customer Support Chatbot](https://github.com/aaliya1719/aws-customer-support-chatbot)**<br/>
-<sub>Course project focused on prompting for effective LLM reasoning with Bedrock AgentCore.</sub><br/><br/>
+#### [Customer Support Chatbot](https://github.com/aaliya1719/aws-customer-support-chatbot)
+
+Course project focused on prompting for effective LLM reasoning with Bedrock AgentCore.
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="20" alt="Python" />
 <img src="https://img.shields.io/badge/Bedrock_AgentCore-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900" height="20" alt="Amazon Bedrock AgentCore" />
 
@@ -115,7 +133,7 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
 
 ---
 
-### Open-source contributions
+## Open-source contributions
 
 - **[Agri](https://github.com/Eshajha19/agri)** — 10 merged PRs (seasonal pest calendar, navigation layout, theme contrast, and bug fixes)
 - **[NightmareNet](https://github.com/Adit-Jain-srm/NightmareNet)** — 2 merged PRs (GitHub security policy and dependency fixes)
@@ -125,30 +143,34 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
 
 ---
 
-### Tech stack
+## Tech stack
 
-**Languages**<br/>
+#### Languages
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="22" alt="Python" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" height="22" alt="Java" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="22" alt="TypeScript" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" height="22" alt="JavaScript" />
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" height="22" alt="C" />
 
-**Web & UI**<br/>
+#### Web & UI
+
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" height="22" alt="React" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" height="22" alt="Vite" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" height="22" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" height="22" alt="CSS3" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" height="22" alt="Streamlit" />
 
-**Backend & Data**<br/>
+#### Backend & Data
+
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" height="22" alt="FastAPI" />
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" height="22" alt="Flask" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" height="22" alt="Node.js" />
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" height="22" alt="Supabase" />
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" height="22" alt="PostgreSQL" />
 
-**AI, Cloud & Tools**<br/>
+#### AI, Cloud & Tools
+
 <img src="https://img.shields.io/badge/Gemini_%2F_ADK-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" height="22" alt="Gemini / ADK" />
 <img src="https://img.shields.io/badge/AWS_%2F_Bedrock-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900" height="22" alt="AWS / Bedrock" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" height="22" alt="Git" />
@@ -157,7 +179,7 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
 
 ---
 
-### GitHub at a glance
+## GitHub at a glance
 
 <div align="center">
   <picture>
@@ -192,7 +214,7 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
 
 ---
 
-### Connect
+## Connect
 
 <div align="center">
   <a href="https://www.linkedin.com/in/aaliya-shaikh-4080b93a0/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2B2033?style=for-the-badge&logo=linkedin&logoColor=E4C8EA" height="32" alt="LinkedIn" /></a>
