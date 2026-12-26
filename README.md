@@ -17,11 +17,11 @@
 
 ## About me
 
-> I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ideas into working applications and exploring how software systems are built in the real world. I learn best by building, experimenting, and improving through hands-on development.
+I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ideas into working applications and exploring how software systems are built in the real world. I learn best by building, experimenting, and improving through hands-on development.
 
-- 💻 Exploring Software Development, Web Development, Open Source, AI/ML, Agentic AI, and Generative AI
-- 🌱 Learning by building projects, experimenting with new ideas, and strengthening my technical skills
-- 🚀 Focused on problem-solving, continuous learning, and building better projects with every iteration
+💻 Exploring Software Development, Web Development, Open Source, AI/ML, Agentic AI, and Generative AI<br/>
+🌱 Learning by building projects, experimenting with new ideas, and strengthening my technical skills<br/>
+🚀 Focused on problem-solving, continuous learning, and building better projects with every iteration
 
 ---
 
