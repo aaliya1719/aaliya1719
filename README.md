@@ -1,11 +1,17 @@
-<p align="center">
+<div align="center">
   <img src="assets/profile-header.svg" alt="Aaliya Shaikh, a Computer Engineering student learning by building" width="100%" />
-</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aaliya-shaikh-4080b93a0/"><img src="https://img.shields.io/badge/LinkedIn-2B2033?style=flat-square&logo=linkedin&logoColor=E4C8EA" alt="LinkedIn" /></a>
-  <a href="https://github.com/aaliya1719"><img src="https://img.shields.io/badge/GitHub-3B283E?style=flat-square&logo=github&logoColor=FFF7FA" alt="GitHub" /></a>
-</p>
+  <br/><br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=21&duration=3000&pause=1000&color=B96F91&center=true&vCenter=true&width=680&lines=B.Tech+Computer+Engineering+Student;Building+Software%2C+AI%2FML+%26+Agentic+Systems;Open+Source+Contributor+%C2%B7+Java+%26+DSA;Turning+Ideas+into+Working+Applications" alt="Typing SVG" />
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/AI%20%2F%20ML-AGENTIC%20SYSTEMS-2B2033?style=flat-square&labelColor=8A5A8E" height="24" alt="AI/ML and Agentic Systems" />
+  <img src="https://img.shields.io/badge/SOFTWARE-ENGINEERING-2B2033?style=flat-square&labelColor=9D6B9E" height="24" alt="Software Engineering" />
+  <img src="https://img.shields.io/badge/OPEN-SOURCE-2B2033?style=flat-square&labelColor=B96F91" height="24" alt="Open Source" />
+  <img src="https://komarev.com/ghpvc/?username=aaliya1719&style=flat-square&color=8A5A8E&label=PROFILE+VIEWS" height="24" alt="Profile views" />
+</div>
 
 ## About me
 
@@ -151,13 +157,15 @@ Course project focused on prompting for effective LLM reasoning with Bedrock Age
 ## GitHub at a glance
 
 <div align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aaliya1719&theme=dracula" alt="GitHub statistics" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aaliya1719&theme=dracula" alt="Languages across my repositories" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aaliya1719&theme=dracula" alt="GitHub statistics" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aaliya1719&theme=dracula" alt="Languages across my repositories" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=aaliya1719&hide_border=true&background=201A24&ring=D4B1DF&fire=D88EA8&currStreakLabel=E4C8EA&sideLabels=E7CCD8&currStreakNum=FFF7FA&sideNums=FFF7FA&dates=BCA9BD" alt="GitHub total contributions and current and longest streaks for Aaliya" width="100%" />
+  <img height="165" src="https://streak-stats.demolab.com?user=aaliya1719&hide_border=true&background=201A24&ring=D4B1DF&fire=D88EA8&currStreakLabel=E4C8EA&sideLabels=E7CCD8&currStreakNum=FFF7FA&sideNums=FFF7FA&dates=BCA9BD" alt="GitHub total contributions and current and longest streaks for Aaliya" />
 </div>
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaliya1719/aaliya1719/output/github-contribution-grid-snake-dark.svg" />
@@ -167,7 +175,8 @@ Course project focused on prompting for effective LLM reasoning with Bedrock Age
 
 ## Connect
 
-<p>
-  <a href="https://www.linkedin.com/in/aaliya-shaikh-4080b93a0/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2B2033?style=flat-square&logo=linkedin&logoColor=E4C8EA" alt="LinkedIn" /></a>
-  <a href="https://github.com/aaliya1719"><img src="https://img.shields.io/badge/GitHub-Follow-352334?style=flat-square&logo=github&logoColor=F2C6D6" alt="GitHub" /></a>
-</p>
+<div align="center">
+  <a href="https://www.linkedin.com/in/aaliya-shaikh-4080b93a0/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2B2033?style=for-the-badge&logo=linkedin&logoColor=E4C8EA" height="32" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://github.com/aaliya1719"><img src="https://img.shields.io/badge/GitHub-Follow-352334?style=for-the-badge&logo=github&logoColor=F2C6D6" height="32" alt="GitHub" /></a>
+</div>
