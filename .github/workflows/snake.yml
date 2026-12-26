@@ -22,7 +22,9 @@ jobs:
         uses: Platane/snk@v3
         with:
           github_user_name: aaliya1719
-          outputs: dist/github-contribution-grid-snake.svg
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=%23B96F91&color_dots=%23F1E8F0,%23E0CEE1,%23C9AFCF,%23AF8FB8,%238A668F
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23E7B8C8&color_dots=%23241D2A,%234A3752,%23735A7B,%23A984AD,%23DCC1E3
 
       - name: Publish snake to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

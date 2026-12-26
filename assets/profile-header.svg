@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" role="img" aria-labelledby="title description">
+  <title id="title">Aaliya Shaikh | Computer Engineering student</title>
+  <desc id="description">A muted plum and rose banner about learning by building.</desc>
+  <defs>
+    <linearGradient id="plum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#251D2A"/>
+      <stop offset="1" stop-color="#422D3D"/>
+    </linearGradient>
+    <radialGradient id="roseGlow">
+      <stop offset="0" stop-color="#D88EA8" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#D88EA8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="210" rx="22" fill="url(#plum)"/>
+  <rect x="1" y="1" width="1198" height="208" rx="21" fill="none" stroke="#D4B1DF" stroke-opacity=".25"/>
+  <circle cx="1020" cy="104" r="170" fill="url(#roseGlow)"/>
+  <path d="M850 170C900 54 1038 25 1165 93" fill="none" stroke="#D4B1DF" stroke-opacity=".75" stroke-width="1.5"/>
+  <path d="M876 188C952 95 1069 80 1180 132" fill="none" stroke="#D88EA8" stroke-opacity=".8" stroke-width="1.5"/>
+  <circle cx="950" cy="93" r="4" fill="#E8C4D3"/>
+  <circle cx="1094" cy="73" r="3" fill="#D4B1DF"/>
+  <circle cx="1139" cy="151" r="5" fill="#D88EA8"/>
+  <text x="72" y="60" fill="#D4B1DF" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">COMPUTER ENGINEERING / BUILD LOG</text>
+  <text x="70" y="117" fill="#FFF7FA" font-family="Georgia, serif" font-size="43">Aaliya Shaikh</text>
+  <text x="73" y="153" fill="#E9D6E3" font-family="Arial, sans-serif" font-size="17">Learning by building, experimenting, and iterating.</text>
+</svg>
