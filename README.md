@@ -13,6 +13,7 @@
   <img src="https://komarev.com/ghpvc/?username=aaliya1719&style=flat-square&color=8A5A8E&label=PROFILE+VIEWS" height="22" alt="Profile views" />
 </div>
 ---
+
 ### About me
 
 I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ideas into working applications and exploring how software systems are built in the real world. I learn best by building, experimenting, and improving through hands-on development.
@@ -23,6 +24,7 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
 🌱 Learning by building projects, experimenting with new ideas, and strengthening my technical skills<br/>
 🚀 Focused on problem-solving, continuous learning, and building better projects with every iteration
 ---
+
 ### Highlighted projects
 
 <table>
@@ -74,6 +76,7 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
 </tr>
 </table>
 ---
+
 ### Course-based AWS highlights
 
 <sub>Part of my **Udacity AWS AI Engineering** coursework (includes starter materials; shared as hands-on learning builds).</sub>
@@ -107,6 +110,7 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
 </tr>
 </table>
 ---
+
 ### Open-source contributions
 
 - **[Agri](https://github.com/Eshajha19/agri)** — 10 merged PRs (seasonal pest calendar, navigation layout, theme contrast, and bug fixes)
@@ -115,6 +119,7 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
 - **[Student Notes App](https://github.com/karthik2004-tech/student-notes-app)** — 1 merged PR (decision wheel feature)
 - **[AI Resume Analyzer](https://github.com/Muskankr/AI-Resume-Analyzer)** — 1 merged PR (results print/export feature)
 ---
+
 ### Tech stack
 
 **Languages**<br/>
@@ -145,6 +150,7 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="22" alt="GitHub" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" height="22" alt="Vercel" />
 ---
+
 ### GitHub at a glance
 
 <div align="center">
@@ -178,6 +184,7 @@ I'm a second-year **B.Tech Computer Engineering** student who enjoys turning ide
   <img src="https://raw.githubusercontent.com/aaliya1719/aaliya1719/output/github-contribution-grid-snake.svg" alt="Contribution snake following Aaliya's GitHub contribution calendar" width="100%" />
 </picture>
 ---
+
 ### Connect
 
 <div align="center">
